@@ -1,0 +1,196 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    /* box-sizing: border-box; */
+    font-family: "JetBrains Mono" ;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    font-size: 60px;
+    margin: 20px;
+}
+
+.app-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    padding: 10px;
+    gap: 30px;
+    list-style: none;
+}
+
+.app-list li {
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.name-pokemon {
+    text-transform: uppercase;
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+.img-pokemon {
+    width: 50%;
+    padding: 20px;
+}
+
+
+.pokemon.normal {
+    background-color: #a6adc8;
+    box-shadow: 10px 4px 0 rgba(30, 32, 48, 0.6);
+  }
+  .pokemon.normal .name-type {
+    color: rgba(30, 32, 48, 0.6);
+  }
+  
+  .pokemon.fire {
+    background-color: #f38ba8;
+    box-shadow: 10px 4px 0 rgba(120, 40, 60, 0.6);
+  }
+  .pokemon.fire .name-type {
+    color: rgba(120, 40, 60, 0.6);
+  }
+  
+  .pokemon.water {
+    background-color: #89b4fa;
+    box-shadow: 10px 4px 0 rgba(30, 60, 100, 0.6);
+  }
+  .pokemon.water .name-type {
+    color: rgba(30, 60, 100, 0.6);
+  }
+  
+  .pokemon.electric {
+    background-color: #f9e2af;
+    box-shadow: 10px 4px 0 rgba(120, 100, 40, 0.6);
+  }
+  .pokemon.electric .name-type {
+    color: rgba(120, 100, 40, 0.6);
+  }
+  
+  .pokemon.grass {
+    background-color: #a6e3a1;
+    box-shadow: 10px 4px 0 rgba(40, 80, 40, 0.6);
+  }
+  .pokemon.grass .name-type {
+    color: rgba(40, 80, 40, 0.6);
+  }
+  
+  .pokemon.ice {
+    background-color: #94e2d5;
+    box-shadow: 10px 4px 0 rgba(40, 80, 80, 0.6);
+  }
+  .pokemon.ice .name-type {
+    color: rgba(40, 80, 80, 0.6);
+  }
+  
+  .pokemon.fighting {
+    background-color: #eba0ac;
+    box-shadow: 10px 4px 0 rgba(100, 40, 50, 0.6);
+  }
+  .pokemon.fighting .name-type {
+    color: rgba(100, 40, 50, 0.6);
+  }
+  
+  .pokemon.poison {
+    background-color: #cba6f7;
+    box-shadow: 10px 4px 0 rgba(80, 50, 120, 0.6);
+  }
+  .pokemon.poison .name-type {
+    color: rgba(80, 50, 120, 0.6);
+  }
+  
+  .pokemon.ground {
+    background-color: #f5c2e7;
+    box-shadow: 10px 4px 0 rgba(120, 60, 100, 0.6);
+  }
+  .pokemon.ground .name-type {
+    color: rgba(120, 60, 100, 0.6);
+  }
+  
+  .pokemon.flying {
+    background-color: #89dceb;
+    box-shadow: 10px 4px 0 rgba(30, 80, 90, 0.6);
+  }
+  .pokemon.flying .name-type {
+    color: rgba(30, 80, 90, 0.6);
+  }
+  
+  .pokemon.psychic {
+    background-color: #f5e0dc;
+    box-shadow: 10px 4px 0 rgba(100, 60, 60, 0.6);
+  }
+  .pokemon.psychic .name-type {
+    color: rgba(100, 60, 60, 0.6);
+  }
+  
+  .pokemon.bug {
+    background-color: #a6e3a1;
+    box-shadow: 10px 4px 0 rgba(40, 80, 40, 0.6);
+  }
+  .pokemon.bug .name-type {
+    color: rgba(40, 80, 40, 0.6);
+  }
+  
+  .pokemon.rock {
+    background-color: #fab387;
+    box-shadow: 10px 4px 0 rgba(120, 60, 20, 0.6);
+  }
+  .pokemon.rock .name-type {
+    color: rgba(120, 60, 20, 0.6);
+  }
+  
+  .pokemon.ghost {
+    background-color: #988ba2;
+    box-shadow: 10px 4px 0 rgba(30, 20, 40, 0.6);
+  }
+  .pokemon.ghost .name-type {
+    color: rgba(30, 20, 40, 0.6);
+  }
+  
+  .pokemon.dragon {
+    background-color: #b4befe;
+    box-shadow: 10px 4px 0 rgba(50, 60, 150, 0.6);
+  }
+  .pokemon.dragon .name-type {
+    color: rgba(50, 60, 150, 0.6);
+  }
+  
+  .pokemon.dark {
+    background-color: #45475a;
+    box-shadow: 10px 4px 0 rgba(0, 0, 0, 0.6);
+  }
+  .pokemon.dark .name-type {
+    color: rgba(0, 0, 0, 0.6);
+  }
+  
+  .pokemon.steel {
+    background-color: #9399b2;
+    box-shadow: 10px 4px 0 rgba(40, 40, 60, 0.6);
+  }
+  .pokemon.steel .name-type {
+    color: rgba(40, 40, 60, 0.6);
+  }
+  
+  .pokemon.fairy {
+    background-color: #f2cdcd;
+    box-shadow: 10px 4px 0 rgba(100, 60, 60, 0.6);
+  }
+  .pokemon.fairy .name-type {
+    color: rgba(100, 60, 60, 0.6);
+  }
+  
+
+
