@@ -7,6 +7,11 @@
     /* box-sizing: border-box; */
     font-family: "JetBrains Mono" ;
 }
+body {
+  position: absolute;
+  background-image: url("/css/assets/pokemon-hd-fazqcs1tmwwte1ap.jpg");
+  backdrop-filter: blur(10px);
+}
 
 .container {
     display: flex;
@@ -16,8 +21,13 @@
 }
 
 h1 {
-    font-size: 60px;
-    margin: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 img {
+  width: 30%;
 }
 
 .app-list {
@@ -30,6 +40,13 @@ h1 {
 
 .app-list li {
     border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.app-list li a {
     display: flex;
     flex-direction: column;
     justify-content: center;
